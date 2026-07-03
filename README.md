@@ -27,9 +27,8 @@ npm run lighthouse
 
 ## Trade-offs
 
-- The hosted URL is not filled in from this local environment. Add the Vercel or Netlify URL here after deployment.
 - The local sandbox could not attach Lighthouse CLI to headless Chrome, so the final Lighthouse screenshot should be generated manually in Chrome after deployment or from the local app.
 
 ## Live URL
 
-Pending deployment.
+https://nua-market.vercel.app/
